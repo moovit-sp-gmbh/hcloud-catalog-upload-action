@@ -208,3 +208,7 @@ performing the following steps:
 1. **Tagging the new release:** Once a valid new tag is entered, the script tags the new release.
 1. **Pushing the new tag to the remote:** Finally, the script pushes the new tag to the remote repository. From here, you will need to
    create a new release in GitHub and users can easily reference the new tag in their workflows.
+
+## License
+
+Copyright (c) 2026 MoovIT Software Products GmbH. Licensed under the [MIT License](LICENSE). "helmut.cloud" is a trademark of MoovIT; see the [trademark policy](https://github.com/moovit-sp-gmbh/hcloud-docs/blob/main/TRADEMARKS.md).
