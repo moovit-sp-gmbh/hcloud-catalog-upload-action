@@ -1,0 +1,21 @@
+# License overrides for the OSS checks workflow (HCLOUD-5363). Each entry was reviewed by hand.
+
+[[PackageOverrides]]
+name = "buildcheck"
+license.override = ["MIT"]
+reason = "verified manually: upstream declares MIT"
+
+[[PackageOverrides]]
+name = "cpu-features"
+license.override = ["MIT"]
+reason = "verified manually: upstream declares MIT"
+
+[[PackageOverrides]]
+name = "exit"
+license.override = ["MIT"]
+reason = "verified manually: upstream declares MIT"
+
+[[PackageOverrides]]
+name = "ssh2"
+license.override = ["MIT"]
+reason = "verified manually: upstream declares MIT"
